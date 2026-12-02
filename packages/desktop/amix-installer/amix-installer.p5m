@@ -88,6 +88,31 @@ depend type=require fmri=developer/build/gnu-make
 depend type=require fmri=web/curl
 # tools/amix-pkg-config runs the host pkg-config over the sysroot's .pc files
 depend type=require fmri=developer/build/pkg-config
+# the Build tab: host tools the amix-userland recipes call (the Debian package's
+# Suggests). Group dependencies: installed with the installer, "pkg avoid"
+# keeps one out. cmake: library/libupnp, sdl2 and others; flex, gperf,
+# x11-protocols, libx11, libxt, libxext, font-utilities: the X11 components;
+# pillow, cython, mako, libpng: the Python and graphics ones. The ARM cross
+# compiler of core 1's components has no OpenIndiana package.
+depend type=group fmri=developer/build/autoconf
+depend type=group fmri=developer/build/automake
+depend type=group fmri=developer/build/cmake
+depend type=group fmri=developer/build/libtool
+depend type=group fmri=developer/build/meson
+depend type=group fmri=developer/build/ninja
+depend type=group fmri=developer/gperf
+depend type=group fmri=developer/lexer/flex
+depend type=group fmri=image/library/libpng16
+depend type=group fmri=library/python/cython-39
+depend type=group fmri=library/python/mako-39
+depend type=group fmri=library/python/pillow-39
+depend type=group fmri=text/gnu-gettext
+depend type=group fmri=text/texinfo
+depend type=group fmri=x11/font-utilities
+depend type=group fmri=x11/header/x11-protocols
+depend type=group fmri=x11/library/libx11
+depend type=group fmri=x11/library/libxext
+depend type=group fmri=x11/library/toolkit/libxt
 # the Build tab: the AMIX compiler without the 68060-built libamixc99.a, and the base sysroot
 depend type=optional fmri=developer/amix/gcc-14@14.2.0-2026.0.0.5
 depend type=optional fmri=developer/amix/sysroot

@@ -25,8 +25,8 @@ BUILD_STYLE =		justmake
 include ../../../make-rules/shared-macros.mk
 
 COMPONENT_NAME =	amix-installer
-COMPONENT_VERSION =	0.9.5
-COMPONENT_REVISION =	0
+COMPONENT_VERSION =	0.9.6
+COMPONENT_REVISION =	1
 COMPONENT_SUMMARY =	AMIX Installer: Amiga UNIX disks and packages from the desktop
 COMPONENT_PROJECT_URL =	https://github.com/isoriano1968/amix-userland
 COMPONENT_FMRI =	desktop/amix-installer
@@ -34,10 +34,10 @@ COMPONENT_CLASSIFICATION = System/Administration and Configuration
 COMPONENT_LICENSE =	MIT
 COMPONENT_LICENSE_FILE = amix-installer.license
 
-AMIX_USERLAND_COMMIT =	3ade5b9aac6ba0127929c2356a9611c0410e949a
+AMIX_USERLAND_COMMIT =	45a25e7e0fb7face43856894cb43c2eea387c561
 COMPONENT_SRC =		amix-userland-$(AMIX_USERLAND_COMMIT)
 COMPONENT_ARCHIVE =	$(COMPONENT_SRC).tar.gz
-COMPONENT_ARCHIVE_HASH = sha256:6d1b9d493c8cdb70da9e67de709c18ea1299f9126a74685002c2c4f7e550970d
+COMPONENT_ARCHIVE_HASH = sha256:c6349383f64b1009d010cf9aede96c0be2ac2e7a3dbbe334dde10034bf0c612f
 COMPONENT_ARCHIVE_URL =	https://github.com/isoriano1968/amix-userland/archive/$(AMIX_USERLAND_COMMIT).tar.gz
 
 include $(WS_MAKE_RULES)/common.mk

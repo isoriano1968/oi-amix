@@ -93,15 +93,19 @@ depend type=require fmri=developer/build/pkg-config
 # keeps one out. cmake: library/libupnp, sdl2 and others; flex, gperf,
 # x11-protocols, libx11, libxt, libxext, font-utilities: the X11 components;
 # pillow, cython, mako, libpng: the Python and graphics ones. The ARM cross
-# compiler of core 1's components has no OpenIndiana package.
+# compiler of core 1's components has no OpenIndiana package. gcc-14: the host
+# C compiler for the host tools some recipes build (X11R6.3's imake in
+# x11/xserver-amix); bison: x11/twm's grammar.
 depend type=group fmri=developer/build/autoconf
 depend type=group fmri=developer/build/automake
 depend type=group fmri=developer/build/cmake
 depend type=group fmri=developer/build/libtool
 depend type=group fmri=developer/build/meson
 depend type=group fmri=developer/build/ninja
+depend type=group fmri=developer/gcc-14
 depend type=group fmri=developer/gperf
 depend type=group fmri=developer/lexer/flex
+depend type=group fmri=developer/parser/bison
 depend type=group fmri=image/library/libpng16
 depend type=group fmri=library/python/cython-39
 depend type=group fmri=library/python/mako-39
